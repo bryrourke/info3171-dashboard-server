@@ -1,0 +1,9 @@
+{
+  "appService.zipIgnorePattern": [
+    "node_modules{,/**}",
+    ".vscode{,/**}"
+  ],
+  "appService.defaultWebAppToDeploy": "/subscriptions/63fe012d-2244-4c78-9e5a-0da48002c824/resourceGroups/info3171-dashboard/providers/Microsoft.Web/sites/dashboard-nodejs-backend",
+  "appService.deploySubpath": ".",
+  "liveServer.settings.port": 5501
+}
